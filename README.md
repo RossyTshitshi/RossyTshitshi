@@ -55,6 +55,6 @@ I design and build digital solutions for businesses and institutions: web applic
 
 ### Liens · Links
 
-- Portfolio : https://rossytshitshi.github.io/
+- Portfolio : https://rossytshitshi.github.io/ · English: https://rossytshitshi.github.io/en/
 - LinkedIn : https://www.linkedin.com/in/rossy-tshitshi-9ba923229/
 - Localisation · Location : Matadi, DR Congo
